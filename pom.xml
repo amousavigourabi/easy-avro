@@ -17,25 +17,25 @@
     <maven.version>3.6.0</maven.version>
 
     <checkstyle.version>3.6.0</checkstyle.version>
-    <enforcer.version>3.6.3</enforcer.version>
-    <failsafe.version>3.5.6</failsafe.version>
-    <jacoco.version>0.8.15</jacoco.version>
-    <junit.jupiter.version>6.1.1</junit.jupiter.version>
-    <lombok.version>1.18.46</lombok.version>
-    <mockito.version>5.23.0</mockito.version>
+    <enforcer.version>3.7.0</enforcer.version>
+    <failsafe.version>3.6.1</failsafe.version>
+    <jacoco.version>0.8.16</jacoco.version>
+    <junit.jupiter.version>6.1.3</junit.jupiter.version>
+    <lombok.version>1.18.48</lombok.version>
+    <mockito.version>5.25.0</mockito.version>
     <pitest.junit.version>1.2.3</pitest.junit.version>
-    <pitest.version>1.25.5</pitest.version>
+    <pitest.version>1.30.2</pitest.version>
     <pmd.version>3.28.0</pmd.version>
     <shade.version>3.6.2</shade.version>
-    <spotless.version>3.8.0</spotless.version>
-    <surefire.version>3.5.6</surefire.version>
+    <spotless.version>3.12.0</spotless.version>
+    <surefire.version>3.6.1</surefire.version>
   </properties>
 
   <dependencies>
     <dependency>
       <groupId>org.apache.avro</groupId>
       <artifactId>avro</artifactId>
-      <version>1.12.1</version>
+      <version>1.12.2</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
@@ -88,7 +88,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.15.0</version>
+        <version>3.16.0</version>
         <configuration>
           <source>${maven.compiler.source}</source>
           <target>${maven.compiler.source}</target>
